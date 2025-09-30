@@ -2,6 +2,7 @@ import BlurFade from "@/components/ui/blur-fade";
 import BlurIn from "@/components/ui/blur-in";
 import { CommandMenuWrapper } from "@/components/home/get-started-wrapper";
 import { Leaf, ShoppingBag, Star, Users } from "lucide-react";
+import { RecycleChecker } from "@/components/recycle-checker";
 
 export default function Home() {
   return (
@@ -97,6 +98,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <RecycleChecker/>
     </div>
   );
 }
